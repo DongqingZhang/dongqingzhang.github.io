@@ -8,7 +8,6 @@ This is my personal website showcasing my work as a Machine Learning Engineer at
 - Minimalistic layout with focus on content
 - Responsive design for all devices
 - Simple navigation and smooth scrolling
-- Professional typography using Georgia and Helvetica fonts
 
 ## Technologies Used
 
@@ -44,4 +43,4 @@ To run this website locally:
 - Email: zhangdq20@gmail.com
 - LinkedIn: [Dongqing Zhang](https://www.linkedin.com/in/dongqing-zhang-7054885b/)
 - GitHub: [@DongqingZhang](https://github.com/DongqingZhang)
-- Location: Mountain View, CA
+- Location: Palo Alto, CA, USA
